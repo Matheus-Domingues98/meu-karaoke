@@ -1,8 +1,6 @@
 // Sidebar.jsx
 
 import React from 'react';
-// Importação de ícones de uma biblioteca popular (ex: react-icons)
-// Para este exemplo, vou usar texto e classes genéricas.
 import './Sidebar.css'; // O CSS para a sidebar
 
 const Sidebar = () => {

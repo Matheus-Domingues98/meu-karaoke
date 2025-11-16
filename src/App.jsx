@@ -1,9 +1,7 @@
-// App.jsx
-
 import React from 'react';
 import Sidebar from './components/Sidebar';
 import MenuManager from './components/MenuManager';
-import './App.css'; // Estilos globais para o dark mode e layout
+import './App.css';
 
 const App = () => {
   return (
